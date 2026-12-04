@@ -1,0 +1,304 @@
+{
+  "config": {
+    "dureeEffacementMs": 150000,
+    "flouMaxPx": 6,
+    "dureeRoueMs": 4200,
+    "salut": "Bienvenue, visiteur !",
+    "ecartRestauration": 0.5
+  },
+  "epoques": [
+    {
+      "annee": 2007,
+      "periode": "passe",
+      "imagine": false,
+      "titre": "Le premier téléphone tactile",
+      "lieu": "San Francisco, États-Unis",
+      "lat": 37.78,
+      "lng": -122.40,
+      "fait": "Le 9 janvier 2007, un téléphone presque sans bouton, piloté du bout du doigt, est présenté sur scène. Le smartphone va changer la façon dont les humains communiquent.",
+      "borne": "Nous sommes le 9 janvier 2007, dans une grande salle de San Francisco. Sur scène, un téléphone se pose dans la main : un écran d'environ 3,5 pouces, presque aucun bouton, et tout se commande du bout du doigt. Pincer deux doigts pour agrandir une photo semble alors presque magique. Quelques mois plus tard, il arrive dans les boutiques.",
+      "plus": "Avant 2007, la plupart des téléphones avaient un clavier de touches. Depuis, des milliards de personnes gardent un petit ordinateur dans leur poche.",
+      "source": "Computer History Museum (computerhistory.org)",
+      "personnage": {
+        "nom": "Inès, la présentatrice",
+        "indice": "Regarde bien ce téléphone : il n'a presque plus de touches. Tout se passe sur l'écran !",
+        "peau": "#f1c27d", "cheveux": "#3b2314", "haut": "#e4572e", "bas": "#2f3e5c"
+      },
+      "decor": "ville",
+      "palette": {
+        "ciel": ["#cfe8ff", "#f9e0c7"], "loin": "#8fb3d9", "moyen": "#5b7fa8", "moyen2": "#7197c2",
+        "sol": "#3c4f66", "accent": "#e4572e", "clair": "#f4f1ea", "sombre": "#26344a", "eau": "#3a78b5",
+        "roue": "#e4572e", "nuit": false
+      },
+      "defi": {
+        "type": "choix",
+        "consigne": "Le public découvre un téléphone très surprenant. Qu'est-ce qui le rend si nouveau ?",
+        "question": "Qu'est-ce qui rend ce téléphone si nouveau ?",
+        "options": [
+          "Téléphone tout écran, sans bouton physique",
+          "Un téléphone à manivelle",
+          "Un téléphone avec un très grand clavier",
+          "Un téléphone qui se plie en trois",
+          "Un téléphone à cadran rotatif"
+        ],
+        "bonne": 0
+      },
+      "objet": {
+        "nom": "Le Premier Appel",
+        "icone": "📱",
+        "alt": "Un téléphone tactile",
+        "fiche": "Un téléphone qui tient dans la main et se commande du bout du doigt. Il a rapproché des milliers de voix, de photos et d'idées."
+      },
+      "quiz": {
+        "question": "En quelle année ce téléphone presque sans bouton a-t-il été présenté ?",
+        "options": ["2003", "2007", "2012"],
+        "bonne": 1
+      }
+    },
+    {
+      "annee": 2015,
+      "periode": "passe",
+      "imagine": false,
+      "titre": "La Philharmonie de Paris",
+      "lieu": "Parc de la Villette, Paris",
+      "lat": 48.892,
+      "lng": 2.394,
+      "fait": "En janvier 2015, une grande salle de concert ouvre à Paris pour rapprocher la musique de tous les publics.",
+      "borne": "En janvier 2015, la Philharmonie de Paris ouvre ses portes dans le parc de la Villette, au nord-est de la capitale. Sa grande salle peut accueillir jusqu'à 2 400 personnes, installées tout autour de l'orchestre. Le bâtiment, dessiné par l'architecte Jean Nouvel, a une façade métallique aux reflets changeants. L'idée : que chacun, petit ou grand, puisse venir écouter, jouer et apprendre la musique.",
+      "plus": "Un orchestre est un grand groupe d'instruments qui jouent ensemble. Do, Ré, Mi et Sol font partie de la gamme, qui compte sept notes.",
+      "source": "Philharmonie de Paris (philharmoniedeparis.fr)",
+      "personnage": {
+        "nom": "Mathis, le chef d'orchestre",
+        "indice": "Chaque note a sa couleur, sa lettre et son nom. Tu peux réécouter la mélodie autant de fois que tu veux !",
+        "peau": "#c68642", "cheveux": "#1b1b1b", "haut": "#2b2d42", "bas": "#2b2d42"
+      },
+      "decor": "salle",
+      "palette": {
+        "ciel": ["#e9d8fd", "#fbcfe8"], "loin": "#b79be0", "moyen": "#7c5cbf", "moyen2": "#9a7fd6",
+        "sol": "#3b2a66", "accent": "#ffb703", "clair": "#f7f0ff", "sombre": "#2a1d4d", "eau": "#6a8fd8",
+        "roue": "#7c5cbf", "nuit": false
+      },
+      "defi": {
+        "type": "melodie",
+        "consigne": "Écoute la mélodie de quatre notes (ou regarde-la), puis rejoue-la avec les quatre touches.",
+        "notes": [
+          { "nom": "Do", "lettre": "D", "couleur": "#c62828", "couleurNom": "rouge", "motif": "●" },
+          { "nom": "Ré", "lettre": "R", "couleur": "#1565c0", "couleurNom": "bleu", "motif": "▲" },
+          { "nom": "Mi", "lettre": "M", "couleur": "#2e7d32", "couleurNom": "vert", "motif": "■" },
+          { "nom": "Sol", "lettre": "S", "couleur": "#f9a825", "couleurNom": "jaune", "motif": "◆" }
+        ],
+        "sequence": ["Do", "Mi", "Sol", "Mi"],
+        "intervalle": 900
+      },
+      "objet": {
+        "nom": "La Note Juste",
+        "icone": "🎼",
+        "alt": "Une partition de musique",
+        "fiche": "Quatre notes bien placées font déjà une mélodie. Une salle de concert est faite pour que la musique rassemble tout le monde."
+      },
+      "quiz": {
+        "question": "Où se trouve la Philharmonie de Paris ?",
+        "options": ["Dans le parc de la Villette", "Au jardin du Luxembourg", "Dans le bois de Boulogne"],
+        "bonne": 0
+      }
+    },
+    {
+      "annee": 2024,
+      "periode": "passe",
+      "imagine": false,
+      "titre": "Les Jeux olympiques de Paris",
+      "lieu": "La Seine, Paris",
+      "lat": 48.862,
+      "lng": 2.289,
+      "fait": "Été 2024 : pour la première fois pour des Jeux d'été, la cérémonie d'ouverture se déroule sur un fleuve, la Seine, et non dans un stade.",
+      "borne": "Le 26 juillet 2024, les athlètes ne défilent pas dans un stade : ils avancent sur des bateaux, le long de la Seine, à Paris. Le parcours s'étend sur environ 6 kilomètres, entre les ponts et les monuments. C'est une première pour des Jeux d'été. Paris avait déjà accueilli les Jeux en 1900 et en 1924, et la flamme revient dans la ville cent ans après la dernière fois.",
+      "plus": "Les Jeux modernes ont été relancés à la fin du XIXe siècle : les premiers ont eu lieu à Athènes en 1896. Avec Paris en 2024, la France a accueilli les Jeux d'été pour la troisième fois.",
+      "source": "Comité international olympique (olympics.com)",
+      "personnage": {
+        "nom": "Louna, la capitaine du bateau",
+        "indice": "Paris a reçu les Jeux trois fois. Pense au début du XXe siècle, puis aux années 1920, puis à notre siècle.",
+        "peau": "#8d5524", "cheveux": "#5b3a1a", "haut": "#0b7285", "bas": "#1f2a44"
+      },
+      "decor": "seine",
+      "palette": {
+        "ciel": ["#bfe3ff", "#fff1c1"], "loin": "#94b9d6", "moyen": "#6b8fb0", "moyen2": "#8fb0cc",
+        "sol": "#324a63", "accent": "#e63946", "clair": "#f3ead7", "sombre": "#243a52", "eau": "#2b6cb0",
+        "roue": "#2b6cb0", "nuit": false
+      },
+      "defi": {
+        "type": "ordre",
+        "consigne": "Paris a accueilli les Jeux d'été à trois reprises. Range ces trois années du plus ancien au plus récent.",
+        "items": [
+          { "id": "1900", "label": "1900", "detail": "Deuxièmes Jeux de l'ère moderne" },
+          { "id": "1924", "label": "1924", "detail": "Les Jeux reviennent à Paris, 24 ans plus tard" },
+          { "id": "2024", "label": "2024", "detail": "Cent ans après 1924, avec une cérémonie sur la Seine" }
+        ],
+        "plusAncien": "Plus ancien",
+        "plusRecent": "Plus récent"
+      },
+      "objet": {
+        "nom": "La Flamme",
+        "icone": "🔥",
+        "alt": "Une petite flamme",
+        "fiche": "Une flamme qui voyage de ville en ville et rappelle que le sport peut réunir tout le monde."
+      },
+      "quiz": {
+        "question": "Où s'est déroulée la cérémonie d'ouverture des Jeux de 2024 ?",
+        "options": ["Sur la Seine", "Dans un stade", "Sur une plage"],
+        "bonne": 0
+      }
+    },
+    {
+      "annee": 2026,
+      "periode": "present",
+      "imagine": false,
+      "titre": "La 20e Nuit de l'Info",
+      "lieu": "Hall du musée",
+      "fait": "Point de départ et d'arrivée du voyage.",
+      "defi": null,
+      "objet": null
+    },
+    {
+      "annee": 2030,
+      "periode": "futur",
+      "imagine": true,
+      "titre": "Eau pour tous",
+      "lieu": "Sfax, Tunisie",
+      "lat": 34.74,
+      "lng": 10.76,
+      "fait": "Innovation imaginée : des usines solaires dessalent l'eau de mer sans polluer et chaque village a de l'eau potable. Base réelle : l'objectif de développement durable n°6 de l'ONU vise l'eau potable pour tous d'ici 2030.",
+      "borne": "Nous voilà à Sfax, en Tunisie, en 2030 : une époque imaginée. Au bord de la mer, des usines alimentées par le soleil transforment l'eau salée en eau potable. Chaque village reçoit sa juste part. Dans la vraie vie, plus de 2 milliards de personnes n'ont pas encore d'eau potable sûre à la maison, et l'ONU s'est donné 2030 comme date pour y arriver.",
+      "plus": "Le dessalement retire le sel de l'eau de mer, avec de la chaleur ou des filtres très fins. Le soleil peut fournir l'énergie nécessaire, ce qui évite de polluer.",
+      "source": "Nations unies, objectif de développement durable n°6 (un.org)",
+      "personnage": {
+        "nom": "Karim, l'ingénieur",
+        "indice": "Une personne, une part d'eau. Plus un village a d'habitants, plus il lui faut d'eau : compare leur nombre !",
+        "peau": "#d9a066", "cheveux": "#2a1a10", "haut": "#00a8cc", "bas": "#5a4632"
+      },
+      "decor": "dessalement",
+      "palette": {
+        "ciel": ["#ffe3b3", "#ffb36b"], "loin": "#e9b872", "moyen": "#c98a4b", "moyen2": "#dba267",
+        "sol": "#7a4f2a", "accent": "#0092b8", "clair": "#fff4e0", "sombre": "#1d4e89", "eau": "#1fb5d1",
+        "roue": "#0092b8", "nuit": false
+      },
+      "defi": {
+        "type": "equilibrer",
+        "consigne": "Tu as 150 unités d'eau à répartir entre trois villages. Déplace les curseurs pour que chacun reçoive une part juste, puis vérifie.",
+        "total": 150,
+        "tolerance": 6,
+        "villages": [
+          { "nom": "Village des Oliviers", "habitants": 200 },
+          { "nom": "Village des Dunes", "habitants": 500 },
+          { "nom": "Village du Port", "habitants": 800 }
+        ]
+      },
+      "objet": {
+        "nom": "La Goutte Pure",
+        "icone": "💧",
+        "alt": "Une goutte d'eau",
+        "fiche": "Une goutte d'eau partagée équitablement. Dans ce futur imaginé, personne n'a soif."
+      },
+      "quiz": {
+        "question": "À quoi sert une usine de dessalement ?",
+        "options": ["À rendre l'eau de mer potable", "À fabriquer de la glace", "À nettoyer les vêtements"],
+        "bonne": 0
+      }
+    },
+    {
+      "annee": 2040,
+      "periode": "futur",
+      "imagine": true,
+      "titre": "Le médecin de poche",
+      "lieu": "Paris, France",
+      "lat": 48.840,
+      "lng": 2.311,
+      "fait": "Innovation imaginée : un capteur discret repère une maladie des semaines avant les premiers symptômes, grâce à une IA médicale. Base réelle : capteurs connectés et IA médicale.",
+      "borne": "Paris, 2040 : une époque imaginée. Léa porte un capteur discret, aussi fin qu'un pansement, qui mesure son rythme cardiaque, son sommeil et sa température. Une IA médicale compare ses mesures au fil des semaines et prévient son médecin quand quelque chose change doucement. Aujourd'hui déjà, des montres connectées mesurent le pouls : demain, elles aideraient à prévenir plutôt qu'à guérir.",
+      "plus": "Un capteur connecté transforme une mesure du corps en nombres. Une IA peut repérer des écarts trop petits pour être vus à l'œil nu, mais c'est toujours un médecin qui décide.",
+      "source": "Organisation mondiale de la santé (who.int)",
+      "personnage": {
+        "nom": "Amina, la médecin",
+        "indice": "Regarde l'évolution sur plusieurs semaines : c'est un chiffre du corps qui change tout doucement, jour après jour.",
+        "peau": "#a0673a", "cheveux": "#1a1a2e", "haut": "#5eead4", "bas": "#2a1f5c"
+      },
+      "decor": "medecin",
+      "palette": {
+        "ciel": ["#2a1f5c", "#e86a92"], "loin": "#4a3a8a", "moyen": "#2e2766", "moyen2": "#41378a",
+        "sol": "#17143d", "accent": "#5eead4", "clair": "#e8e4ff", "sombre": "#100d2e", "eau": "#41378a",
+        "roue": "#c2185b", "nuit": true
+      },
+      "defi": {
+        "type": "choix",
+        "consigne": "Le capteur de Léa a noté plusieurs choses. Une seule doit alerter le médecin de poche. Laquelle ?",
+        "contexte": [
+          "Rythme cardiaque au repos, semaine 1 à 4 : 58, 60, 63, 66 battements par minute",
+          "Pas par jour : environ 8 000, chaque semaine",
+          "Heure du réveil : 7 h, tous les jours",
+          "Température de la chambre : 21 °C"
+        ],
+        "question": "Que signale le médecin de poche ?",
+        "options": [
+          "Rythme cardiaque au repos : monte doucement depuis 3 semaines",
+          "Nombre de pas : identique chaque semaine",
+          "Température de la chambre : stable",
+          "Heure du réveil : toujours la même",
+          "Aucun changement, tout est parfaitement identique"
+        ],
+        "bonne": 0
+      },
+      "objet": {
+        "nom": "Le Pouls",
+        "icone": "❤️",
+        "alt": "Un cœur",
+        "fiche": "Un petit battement régulier, suivi avec douceur. Prévenir tôt, c'est prendre soin de chacun."
+      },
+      "quiz": {
+        "question": "Que repère le médecin de poche de 2040 ?",
+        "options": ["Une maladie avant les premiers symptômes", "La météo du lendemain", "Le prix du pain"],
+        "bonne": 0
+      }
+    },
+    {
+      "annee": 2046,
+      "periode": "futur",
+      "imagine": true,
+      "final": true,
+      "titre": "La ville connectée",
+      "lieu": "Tunis, Tunisie",
+      "lat": 36.80,
+      "lng": 10.18,
+      "fait": "Innovation imaginée : feux, bus et bâtiments se parlent en temps réel. Plus d'embouteillages, une énergie mieux utilisée. Base réelle : villes intelligentes et jumeaux numériques.",
+      "borne": "Tunis, 2046, une époque imaginée. Les feux de circulation, les bus et les bâtiments se parlent en temps réel : un bus en avance patiente, un feu passe au vert pour une ambulance. Résultat : moins d'embouteillages et une énergie mieux utilisée. Aujourd'hui, des villes testent déjà des « jumeaux numériques », des copies virtuelles de la ville pour essayer des idées sans rien casser.",
+      "plus": "Un jumeau numérique est une copie virtuelle d'un lieu, mise à jour avec des données réelles. Il aide à tester des idées avant de les construire.",
+      "source": "ONU-Habitat (unhabitat.org)",
+      "personnage": {
+        "nom": "Sana, la guide de la ville",
+        "indice": "La Clé du Retour se forge avec ta mémoire : remets tes objets dans l'ordre du temps, du plus ancien au plus récent.",
+        "peau": "#e0ac69", "cheveux": "#0d0d0d", "haut": "#fbbf24", "bas": "#0f4c5c"
+      },
+      "decor": "connectee",
+      "palette": {
+        "ciel": ["#0f3b4a", "#2dd4bf"], "loin": "#1d6f7a", "moyen": "#0f4c5c", "moyen2": "#16677a",
+        "sol": "#0b2e3a", "accent": "#fbbf24", "clair": "#d9fbf5", "sombre": "#082029", "eau": "#16677a",
+        "roue": "#0f766e", "nuit": true
+      },
+      "defi": {
+        "type": "ordre_final",
+        "consigne": "Reconstitue ta mémoire : remets les objets de ta collection du plus ancien au plus récent.",
+        "plusAncien": "Plus ancien",
+        "plusRecent": "Plus récent"
+      },
+      "objet": {
+        "nom": "La Clé du Retour",
+        "icone": "🕰️",
+        "alt": "Une horloge ancienne servant de clé",
+        "fiche": "Une clé qui ne s'ouvre pas avec les doigts : elle s'active grâce à la mémoire. Tu l'as reconstituée en remettant le temps dans l'ordre."
+      },
+      "quiz": {
+        "question": "Que se disent les feux, les bus et les bâtiments dans la ville connectée ?",
+        "options": ["Des informations en temps réel", "Des secrets de cuisine", "Rien du tout"],
+        "bonne": 0
+      }
+    }
+  ]
+}
